@@ -1,0 +1,7 @@
+# Choose Your Overlord - Prototype
+
+## User to User Interactions: 
+There are two types of users for this simple app: the MouseMaster (admin) and requester (regular user). Users can only interact with the app through creating/editing requests on one of the list pages, the request page. You can register as a regular user and navigate to the request page to make your request, and you can see other users' requests on the page. These orders go from the oldest requests up at the top to the most recent requests down at the bottom of the page. Once your order is fulfilled the MouseMaster will remove your request from the page. Users do not need to be logged in to view the requests, however they do need to be logged in to access the request page.    
+
+##  User to Domain Interactions: 
+The MouseMaster can perform CRUD operations on _everything_ in the app, from the contents of the list pages to the user objects that exist in the database along with their requests. Users, however, can only create and edit their corresponding requests (i.e. Bob can only edit his own orders, he can't edit Jane's orders). Every signed in user can opt to use Google Calendar to make an event in their calendar to serve as a reminder for when their order(s) will be fulfilled. 
