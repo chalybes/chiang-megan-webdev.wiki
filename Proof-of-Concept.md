@@ -26,5 +26,5 @@ Now this form is only accessible to authenticated users, since only users I allo
 
 http://chiang-megan-webdev.herokuapp.com/project/index.html#!/request
 
-The API my project is supposed to interface with is the Google Calendar API, where upon hitting the button will allow the user to make a call to Google that pulls up their account credentials to make an event into their Google Calendar. If the user is already authenticated through Google's OAuth2 then the event automatically inserts into their calendar. This event can serve as a reminder that they will have their mice/request by a certain date. 
+The API my project is supposed to interface with is the Google Calendar API, where upon hitting the button will allow the user to make a call to Google that pulls up their account credentials to make an event into their Google Calendar. The event is essentially the details they have specified through the Request Form. If the user is already authenticated through Google's OAuth2 then the event automatically inserts into their calendar. This event can serve as a reminder that they will have their mice/request by a certain date. 
 
