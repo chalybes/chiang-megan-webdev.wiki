@@ -14,7 +14,7 @@ The progress of each line is open for everyone to see, there is no need to login
 
 http://chiang-megan-webdev.herokuapp.com/project/index.html#!/listOfRequests
 
-Regular users (authenticated and non-authenticated) can navigate to this page via the footer and view who is in line for certain mouse lines. The plus icon on the header of this page allows users to navigate to the actual request form. 
+Regular users (authenticated and non-authenticated) can navigate to this page via the footer and view who is in line for certain mouse lines. The plus icon on the header of this page allows users to navigate to the actual request form. This icon is only visible to users that have logged in. 
 
 # Request Form
 
